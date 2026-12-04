@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - ci-run sonarcloud security on main(pr [#159])
 - chore-remove redundant toolkit/label job(pr [#161])
 - chore-baseline audit and bump toolkit to 8.1.1(pr [#172])
+- docs-add CLAUDE.md for agent sessions(pr [#173])
 
 ### Fixed
 
@@ -517,6 +518,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#170]: https://github.com/jerus-org/named-colour/pull/170
 [#171]: https://github.com/jerus-org/named-colour/pull/171
 [#172]: https://github.com/jerus-org/named-colour/pull/172
+[#173]: https://github.com/jerus-org/named-colour/pull/173
 [Unreleased]: https://github.com/jerus-org/named-colour/compare/v0.4.2...HEAD
 [0.4.2]: https://github.com/jerus-org/named-colour/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/jerus-org/named-colour/compare/v0.4.0...v0.4.1
