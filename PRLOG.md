@@ -31,6 +31,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - deps: update rust crate rstest to 0.28.0(pr [#171])
 - deps: lock file maintenance(pr [#176])
 - deps: lock file maintenance(pr [#178])
+- deps: update rust crate rstest to 0.29.1(pr [#177])
 
 ## [0.4.2] - 2026-06-19
 
@@ -527,6 +528,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#175]: https://github.com/jerus-org/named-colour/pull/175
 [#176]: https://github.com/jerus-org/named-colour/pull/176
 [#178]: https://github.com/jerus-org/named-colour/pull/178
+[#177]: https://github.com/jerus-org/named-colour/pull/177
 [Unreleased]: https://github.com/jerus-org/named-colour/compare/v0.4.2...HEAD
 [0.4.2]: https://github.com/jerus-org/named-colour/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/jerus-org/named-colour/compare/v0.4.0...v0.4.1
